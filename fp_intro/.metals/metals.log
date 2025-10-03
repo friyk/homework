@@ -1,0 +1,601 @@
+2025.09.22 03:49:12 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.1.
+2025.09.22 03:49:20 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:20 WARN  no build target for: C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala
+2025.09.22 03:49:20 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:20 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:24 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:30 INFO  Shutting down server
+2025.09.22 03:49:30 INFO  shutting down Metals
+2025.09.22 03:49:30 INFO  Exiting server
+2025.09.22 03:49:46 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.1.
+2025.09.22 03:49:46 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:47 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:47 INFO  skipping build import with status 'Dismissed'
+2025.09.22 03:49:47 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:47 WARN  no build target for: C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala
+2025.09.22 03:49:49 INFO  time: code lens generation in 1.64s
+2025.09.22 03:49:51 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:51 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:51 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:51 WARN  no build target for: C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt
+2025.09.22 03:49:51 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:51 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:51 WARN  Could not find semantic tokens for: file:///C:/Users/wesle/Desktop/School/Compiler/homework/fp_intro/build.sbt
+2025.09.22 03:49:52 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:52 WARN  Could not find semantic tokens for: file:///C:/Users/wesle/Desktop/School/Compiler/homework/fp_intro/build.sbt
+2025.09.22 03:49:53 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:55 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:57 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:57 WARN  no build target for: C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt
+2025.09.22 03:49:57 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:57 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:57 WARN  Could not find semantic tokens for: file:///C:/Users/wesle/Desktop/School/Compiler/homework/fp_intro/build.sbt
+2025.09.22 03:49:57 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:57 WARN  Could not find semantic tokens for: file:///C:/Users/wesle/Desktop/School/Compiler/homework/fp_intro/build.sbt
+2025.09.22 03:49:57 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:49:58 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:03 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:03 WARN  no build target for: C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala
+2025.09.22 03:50:03 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:03 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:03 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:05 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:05 WARN  no build target for: C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala
+2025.09.22 03:50:05 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:05 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:05 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:05 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:06 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:09 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 03:50:12 INFO  Shutting down server
+2025.09.22 03:50:12 INFO  shutting down Metals
+2025.09.22 03:50:12 INFO  Exiting server
+2025.09.22 04:03:03 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.1.
+2025.09.22 04:03:03 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 04:03:04 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 04:03:07 INFO  running 'C:\Program Files\Java\jdk-25\bin\java.exe -Djline.terminal=jline.UnsupportedTerminal -Dsbt.log.noformat=true -Dfile.encoding=UTF-8 -jar C:\Users\wesle\AppData\Local\Temp\metals6623711413374548363\sbt-launch.jar -Dbloop.export-jar-classifiers=sources bloopInstall'
+2025.09.22 04:03:08 ERROR [info] [launcher] getting org.scala-sbt sbt 1.11.6  (this may take some time)...
+Sept 22, 2025 4:03:10 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2025.09.22 04:03:10 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 04:03:20 ERROR [info] [launcher] getting Scala 2.12.20 (for sbt)...
+2025.09.22 04:03:20 ERROR WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+2025.09.22 04:03:20 ERROR WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by net.openhft.hashing.UnsafeAccess (file:/C:/Users/wesle/.sbt/boot/scala-2.12.20/org.scala-sbt/sbt/1.11.6/zero-allocation-hashing-0.16.jar)
+2025.09.22 04:03:20 ERROR WARNING: Please consider reporting this to the maintainers of class net.openhft.hashing.UnsafeAccess
+2025.09.22 04:03:20 ERROR WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
+2025.09.22 04:03:20 ERROR WARNING: A restricted method in java.lang.System has been called
+2025.09.22 04:03:20 ERROR WARNING: java.lang.System::load has been called by com.sun.jna.Native in an unnamed module (file:/C:/Users/wesle/.sbt/boot/scala-2.12.20/org.scala-sbt/sbt/1.11.6/jna-5.12.0.jar)
+2025.09.22 04:03:20 ERROR WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+2025.09.22 04:03:20 ERROR WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+2025.09.22 04:03:20 ERROR 
+2025.09.22 04:03:21 INFO  [info] welcome to sbt 1.11.6 (Oracle Corporation Java 25)
+Sept 22, 2025 4:03:21 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2025.09.22 04:03:22 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 04:03:23 INFO  [info] loading settings for project fp_intro-build-build from metals.sbt...
+2025.09.22 04:03:23 INFO  [info] loading project definition from C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\project
+2025.09.22 04:03:27 INFO  [info] loading settings for project fp_intro-build from metals.sbt...
+2025.09.22 04:03:27 INFO  [info] loading project definition from C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project
+2025.09.22 04:03:32 INFO  [success] Generated .bloop\fp_intro-build.json
+2025.09.22 04:03:32 INFO  [success] Total time: 5 s, completed 22 Sept 2025, 4:03:32 am
+2025.09.22 04:03:34 INFO  [info] loading settings for project fp_intro from build.sbt...
+2025.09.22 04:03:34 INFO  [info] set current project to helloworld (in build file:/C:/Users/wesle/Desktop/School/Compiler/homework/fp_intro/)
+2025.09.22 04:03:46 INFO  [success] Generated .bloop\fp_intro.json
+2025.09.22 04:03:46 INFO  [success] Generated .bloop\fp_intro-test.json
+2025.09.22 04:03:46 INFO  [success] Total time: 12 s, completed 22 Sept 2025, 4:03:46 am
+2025.09.22 04:03:46 INFO  time: ran 'sbt bloopInstall' in 38s
+2025.09.22 04:03:46 INFO  Attempting to connect to the build server...
+2025.09.22 04:03:46 INFO  No running Bloop server found, starting one.
+2025.09.22 04:03:57 INFO  Starting compilation server
+2025.09.22 04:03:58 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 04:04:01 INFO  Attempting to connect to the build server...
+2025.09.22 04:04:01 INFO  Found a Bloop server running
+2025.09.22 04:04:01 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 04:04:04 INFO  time: Connected to build server in 18s
+2025.09.22 04:04:04 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.22 04:04:20 INFO  time: indexed workspace in 15s
+2025.09.22 04:04:21 INFO  compiling fp_intro (1 scala source)
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:04:21 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:04:23 INFO  compiling fp_intro-test (1 scala source)
+2025.09.22 04:04:23 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:04:23 INFO  time: compiled fp_intro in 2.6s
+2025.09.22 04:04:24 INFO  time: compiled fp_intro-test in 1.5s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:04:35 INFO  Report absolute-path: ### java.nio.file.FileSystemNotFoundException: Provider "output" not installed
+
+Uri: output:extension-output-scalameta.metals-%231-Metals
+
+
+#### Error stacktrace:
+
+```
+java.base/java.nio.file.Path.of(Path.java:210)
+	java.base/java.nio.file.Paths.get(Paths.java:95)
+	scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:130)
+	scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:190)
+	scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:787)
+	scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:784)
+	scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePathSafe(MetalsEnrichments.scala:768)
+	scala.meta.internal.metals.WorkspaceLspService.getServiceForOpt(WorkspaceLspService.scala:351)
+	scala.meta.internal.metals.WorkspaceLspService.getServiceFor(WorkspaceLspService.scala:360)
+	scala.meta.internal.metals.WorkspaceLspService.executeCommand(WorkspaceLspService.scala:1117)
+	scala.meta.metals.lsp.DelegatingScalaService.executeCommand(DelegatingScalaService.scala:169)
+	java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.request(GenericEndpoint.java:128)
+	org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleRequest(RemoteEndpoint.java:271)
+	org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:201)
+	org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	java.base/java.lang.Thread.run(Thread.java:1474)
+```
+
+Sept 22, 2025 4:04:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
+SEVERE: Internal error: Provider "output" not installed
+java.nio.file.FileSystemNotFoundException: Provider "output" not installed
+	at java.base/java.nio.file.Path.of(Path.java:210)
+	at java.base/java.nio.file.Paths.get(Paths.java:95)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:130)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:190)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:787)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:784)
+	at scala.meta.internal.metals.debug.DebugDiscovery.$anonfun$validate$1(DebugDiscovery.scala:72)
+	at scala.Option.map(Option.scala:242)
+	at scala.meta.internal.metals.debug.DebugDiscovery.validate(DebugDiscovery.scala:72)
+	at scala.meta.internal.metals.debug.DebugDiscovery.debugDiscovery(DebugDiscovery.scala:154)
+	at scala.meta.internal.metals.MetalsLspService.debugDiscovery(MetalsLspService.scala:1486)
+	at scala.meta.internal.metals.WorkspaceLspService.executeCommand(WorkspaceLspService.scala:1118)
+	at scala.meta.metals.lsp.DelegatingScalaService.executeCommand(DelegatingScalaService.scala:169)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.request(GenericEndpoint.java:128)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleRequest(RemoteEndpoint.java:271)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:201)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+2025.09.22 04:04:50 INFO  Report absolute-path: ### java.nio.file.FileSystemNotFoundException: Provider "output" not installed
+
+Uri: output:extension-output-scalameta.metals-%231-Metals
+
+
+#### Error stacktrace:
+
+```
+java.base/java.nio.file.Path.of(Path.java:210)
+	java.base/java.nio.file.Paths.get(Paths.java:95)
+	scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:130)
+	scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:190)
+	scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:787)
+	scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:784)
+	scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePathSafe(MetalsEnrichments.scala:768)
+	scala.meta.internal.metals.WorkspaceLspService.getServiceForOpt(WorkspaceLspService.scala:351)
+	scala.meta.internal.metals.WorkspaceLspService.getServiceFor(WorkspaceLspService.scala:360)
+	scala.meta.internal.metals.WorkspaceLspService.executeCommand(WorkspaceLspService.scala:1117)
+	scala.meta.metals.lsp.DelegatingScalaService.executeCommand(DelegatingScalaService.scala:169)
+	java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.request(GenericEndpoint.java:128)
+	org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleRequest(RemoteEndpoint.java:271)
+	org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:201)
+	org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	java.base/java.lang.Thread.run(Thread.java:1474)
+```
+
+Sept 22, 2025 4:04:50 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
+SEVERE: Internal error: Provider "output" not installed
+java.nio.file.FileSystemNotFoundException: Provider "output" not installed
+	at java.base/java.nio.file.Path.of(Path.java:210)
+	at java.base/java.nio.file.Paths.get(Paths.java:95)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:130)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:190)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:787)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:784)
+	at scala.meta.internal.metals.debug.DebugDiscovery.$anonfun$validate$1(DebugDiscovery.scala:72)
+	at scala.Option.map(Option.scala:242)
+	at scala.meta.internal.metals.debug.DebugDiscovery.validate(DebugDiscovery.scala:72)
+	at scala.meta.internal.metals.debug.DebugDiscovery.debugDiscovery(DebugDiscovery.scala:154)
+	at scala.meta.internal.metals.MetalsLspService.debugDiscovery(MetalsLspService.scala:1486)
+	at scala.meta.internal.metals.WorkspaceLspService.executeCommand(WorkspaceLspService.scala:1118)
+	at scala.meta.metals.lsp.DelegatingScalaService.executeCommand(DelegatingScalaService.scala:169)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.request(GenericEndpoint.java:128)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleRequest(RemoteEndpoint.java:271)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:201)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:05:24 ERROR scala.meta.internal.metals.debug.DiscoveryFailures$NoRunOptionException$: There is nothing to run or test in the current file.
+	at scala.meta.internal.metals.debug.DiscoveryFailures$NoRunOptionException$.<clinit>(DiscoveryFailures.scala:62)
+	at scala.meta.internal.metals.debug.DebugDiscovery.$anonfun$runOrTestFile$2(DebugDiscovery.scala:295)
+	at scala.Option.fold(Option.scala:263)
+	at scala.meta.internal.metals.debug.DebugDiscovery.runOrTestFile(DebugDiscovery.scala:237)
+	at scala.meta.internal.metals.debug.DebugDiscovery.$anonfun$debugDiscovery$1(DebugDiscovery.scala:160)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:470)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.lang.Thread.run(Thread.java:1474)
+
+2025.09.22 04:05:32 INFO  Shutting down server
+2025.09.22 04:05:32 INFO  shutting down Metals
+2025.09.22 04:05:32 INFO  Shut down connection with build server.
+2025.09.22 04:05:32 INFO  Shut down connection with build server.
+2025.09.22 04:05:32 INFO  Exiting server
+2025.09.22 04:06:59 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.1.
+2025.09.22 04:06:59 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 04:07:01 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 04:07:01 INFO  Attempting to connect to the build server...
+2025.09.22 04:07:01 INFO  Found a Bloop server running
+2025.09.22 04:07:01 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 04:07:01 INFO  Attempting to connect to the build server...
+2025.09.22 04:07:01 INFO  Found a Bloop server running
+2025.09.22 04:07:01 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 04:07:01 INFO  time: Connected to build server in 0.42s
+2025.09.22 04:07:01 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.22 04:07:01 INFO  time: Imported build in 0.1s
+2025.09.22 04:07:08 INFO  time: indexed workspace in 6.89s
+2025.09.22 04:07:08 INFO  compiling fp_intro (1 scala source)
+2025.09.22 04:07:08 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:07:08 INFO  time: compiled fp_intro in 0.4s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:07:08 INFO  compiling fp_intro-test (1 scala source)
+2025.09.22 04:07:08 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:07:10 INFO  time: compiled fp_intro-test in 1s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:07:34 INFO  tracing is disabled for protocol dap-server, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\dap-server.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\dap-server.trace.json
+2025.09.22 04:07:34 INFO  tracing is disabled for protocol dap-client, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\dap-client.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\dap-client.trace.json
+2025.09.22 04:07:34 INFO  Starting debug proxy for [sutd.compiler.helloworld.Main]
+2025.09.22 04:07:37 INFO  Loaded expression compiler in 3 seconds
+2025.09.22 04:07:41 INFO  Loaded step filter in 3 seconds
+2025.09.22 04:07:44 INFO  Loaded all sources and classes in 2 seconds
+2025.09.22 04:07:45 INFO  Initialized Scala 3 decoder in 1 second
+2025.09.22 04:07:45 INFO  Trying to attach to remote debuggee VM 127.0.0.1:53240 .
+2025.09.22 04:07:45 INFO  Attaching to debuggee VM succeeded.
+2025.09.22 04:07:45 INFO  Canceling debug proxy for [sutd.compiler.helloworld.Main]
+2025.09.22 04:07:45 INFO  Closing debug server tcp://0.0.0.0:53236
+2025.09.22 04:08:30 INFO  tracing is disabled for protocol dap-server, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\dap-server.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\dap-server.trace.json
+2025.09.22 04:08:30 INFO  tracing is disabled for protocol dap-client, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\dap-client.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\dap-client.trace.json
+2025.09.22 04:08:30 INFO  Starting debug proxy for [sutd.compiler.helloworld.Main]
+2025.09.22 04:08:30 INFO  Loaded expression compiler in 1 millisecond
+2025.09.22 04:08:30 INFO  Loaded step filter in 0 milliseconds
+2025.09.22 04:08:31 INFO  Loaded all sources and classes in 1 second
+2025.09.22 04:08:31 INFO  Initialized Scala 3 decoder in 882 milliseconds
+2025.09.22 04:08:31 INFO  Trying to attach to remote debuggee VM 127.0.0.1:53250 .
+2025.09.22 04:08:31 INFO  Attaching to debuggee VM succeeded.
+2025.09.22 04:08:33 INFO  Canceling debug proxy for [sutd.compiler.helloworld.Main]
+2025.09.22 04:08:33 INFO  Closing debug server tcp://0.0.0.0:53248
+2025.09.22 04:08:50 INFO  Disconnecting from Bloop session...
+2025.09.22 04:08:50 INFO  Shut down connection with build server.
+2025.09.22 04:08:50 INFO  Shut down connection with build server.
+2025.09.22 04:08:50 INFO  Attempting to connect to the build server...
+2025.09.22 04:08:50 INFO  Found a Bloop server running
+2025.09.22 04:08:50 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 04:08:50 INFO  Attempting to connect to the build server...
+2025.09.22 04:08:50 INFO  Found a Bloop server running
+2025.09.22 04:08:50 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 04:08:50 INFO  time: Connected to build server in 0.24s
+2025.09.22 04:08:50 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.22 04:08:52 INFO  time: indexed workspace in 1.88s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 04:13:50 INFO  Shutting down server
+2025.09.22 04:13:50 INFO  shutting down Metals
+2025.09.22 04:13:50 INFO  Shut down connection with build server.
+2025.09.22 04:13:50 INFO  Shut down connection with build server.
+2025.09.22 04:13:50 INFO  Exiting server
+2025.09.22 10:08:55 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.1.
+2025.09.22 10:08:56 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.22 10:08:57 INFO  Attempting to connect to the build server...
+2025.09.22 10:08:57 INFO  No running Bloop server found, starting one.
+2025.09.22 10:08:58 INFO  Starting compilation server
+2025.09.22 10:09:00 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 10:09:00 INFO  Attempting to connect to the build server...
+2025.09.22 10:09:00 INFO  Found a Bloop server running
+2025.09.22 10:09:00 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 10:09:00 INFO  time: Connected to build server in 3.83s
+2025.09.22 10:09:00 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.22 10:09:01 INFO  time: Imported build in 0.12s
+Sept 22, 2025 10:09:01 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Sept 22, 2025 10:09:01 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2025.09.22 10:09:08 INFO  time: indexed workspace in 7.1s
+2025.09.22 10:09:08 INFO  compiling fp_intro (1 scala source)
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 10:09:08 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 10:09:11 INFO  time: compiled fp_intro in 2.64s
+2025.09.22 10:09:11 INFO  compiling fp_intro-test (1 scala source)
+2025.09.22 10:09:11 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 10:09:12 INFO  time: compiled fp_intro-test in 1.23s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Sept 22, 2025 10:09:16 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2025.09.22 10:09:37 INFO  Shutting down server
+2025.09.22 10:09:37 INFO  shutting down Metals
+2025.09.22 10:09:37 INFO  Shut down connection with build server.
+2025.09.22 10:09:37 INFO  Shut down connection with build server.
+2025.09.22 10:09:37 INFO  Exiting server
+2025.09.22 10:09:55 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.1.
+2025.09.22 10:09:56 INFO  Attempting to connect to the build server...
+2025.09.22 10:09:56 INFO  Found a Bloop server running
+2025.09.22 10:09:56 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 10:09:56 INFO  Attempting to connect to the build server...
+2025.09.22 10:09:56 INFO  Found a Bloop server running
+2025.09.22 10:09:57 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 10:09:56 INFO  time: Connected to build server in 0.39s
+2025.09.22 10:09:57 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.22 10:10:04 INFO  time: indexed workspace in 7.02s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Sept 22, 2025 10:10:05 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Sept 22, 2025 10:10:05 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Sept 22, 2025 10:14:15 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Sept 22, 2025 11:08:33 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2025.09.22 11:08:54 INFO  [0m[31m[E][0m Caught java.lang.InterruptedException
+2025.09.22 11:08:54 INFO  [0m[31m[E][0m Caught java.lang.InterruptedException
+2025.09.22 11:08:54 ERROR Bloop 'bsp' command exited with code 1. Something may be wrong with the current configuration.
+Running the [1mclean[0m sub-command to clear the working directory and remove caches might help.
+If the error persists, please report the issue as a bug and attach a log with increased verbosity by passing [1m-v -v -v[0m.
+2025.09.22 11:08:54 ERROR Bloop 'bsp' command exited with code 1. Something may be wrong with the current configuration.
+Running the [1mclean[0m sub-command to clear the working directory and remove caches might help.
+If the error persists, please report the issue as a bug and attach a log with increased verbosity by passing [1m-v -v -v[0m.
+2025.09.22 11:08:55 INFO  No running Bloop server found, starting one.
+2025.09.22 11:08:55 INFO  No running Bloop server found, starting one.
+2025.09.22 11:08:56 INFO  Starting compilation server
+2025.09.22 11:08:56 INFO  Starting compilation server
+2025.09.22 11:08:57 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 11:08:57 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.22 11:08:58 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.22 11:08:58 INFO  time: Imported build in 0.15s
+2025.09.22 11:09:00 INFO  time: indexed workspace in 2.24s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.22 12:53:33 INFO  Shutting down server
+2025.09.22 12:53:33 INFO  shutting down Metals
+2025.09.22 12:53:33 INFO  Shut down connection with build server.
+2025.09.22 12:53:33 INFO  Shut down connection with build server.
+2025.09.22 12:53:33 INFO  Exiting server
+2025.09.23 10:07:49 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.1.
+2025.09.23 10:07:50 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Sept 23, 2025 10:07:52 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+Sept 23, 2025 10:07:52 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2025.09.23 10:07:52 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.23 10:07:52 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.23 10:07:52 INFO  Attempting to connect to the build server...
+2025.09.23 10:07:52 INFO  Found a Bloop server running
+Sept 23, 2025 10:07:52 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+2025.09.23 10:07:52 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.23 10:07:52 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.23 10:07:53 INFO  Attempting to connect to the build server...
+2025.09.23 10:07:53 INFO  Found a Bloop server running
+2025.09.23 10:07:53 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.23 10:07:52 INFO  time: Connected to build server in 0.54s
+2025.09.23 10:07:53 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.23 10:07:53 INFO  time: Imported build in 0.13s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Sept 23, 2025 10:07:56 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Sept 23, 2025 10:07:56 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Sept 23, 2025 10:07:56 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2025.09.23 10:07:57 INFO  time: indexed workspace in 4.11s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Sept 23, 2025 10:07:58 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+Sept 23, 2025 10:07:58 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 27
+Sept 23, 2025 10:07:58 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+Sept 23, 2025 10:08:46 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 200
+Sept 23, 2025 10:09:06 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 388
+Sept 23, 2025 10:10:13 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 584
+Sept 23, 2025 10:13:08 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 722
+Sept 23, 2025 10:13:08 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 724
+Sept 23, 2025 10:13:08 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 725
+Sept 23, 2025 10:13:09 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 727
+Sept 23, 2025 10:13:09 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 728
+Sept 23, 2025 10:13:09 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 732
+2025.09.23 10:13:36 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:13:36 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:13:40 INFO  time: compiled fp_intro in 3.38s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:13:59 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:13:59 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:14:01 INFO  time: compiled fp_intro in 2.22s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Sept 23, 2025 10:15:50 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 881
+2025.09.23 10:16:12 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:16:12 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:16:14 INFO  time: compiled fp_intro in 1.63s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:17:52 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:17:52 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:17:52 INFO  time: compiled fp_intro in 0.67s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Sept 23, 2025 10:18:46 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1214
+Sept 23, 2025 10:18:46 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1215
+Sept 23, 2025 10:18:46 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1216
+Sept 23, 2025 10:18:46 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1218
+2025.09.23 10:19:05 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:19:05 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:19:05 INFO  time: compiled fp_intro in 0.13s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:19:53 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:19:53 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:19:53 INFO  time: compiled fp_intro in 0.15s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:20:43 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:20:43 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:20:43 INFO  time: compiled fp_intro in 0.48s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:21:25 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:21:25 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:21:25 INFO  time: compiled fp_intro in 84ms
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:21:32 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:21:32 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:21:32 INFO  time: compiled fp_intro in 0.35s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:22:06 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:22:06 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:22:06 INFO  time: compiled fp_intro in 0.35s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:23:55 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:23:55 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:23:55 INFO  time: compiled fp_intro in 0.33s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:24:15 INFO  compiling fp_intro (1 scala source)
+2025.09.23 10:24:15 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:24:15 INFO  time: compiled fp_intro in 0.3s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:26:57 INFO  compiling fp_intro-test (1 scala source)
+2025.09.23 10:26:57 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:26:57 INFO  time: compiled fp_intro-test in 0.37s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.23 10:28:29 INFO  Shutting down server
+2025.09.23 10:28:29 INFO  shutting down Metals
+2025.09.23 10:28:29 INFO  Shut down connection with build server.
+2025.09.23 10:28:29 INFO  Shut down connection with build server.
+2025.09.23 10:28:29 INFO  Exiting server
+2025.09.30 10:42:05 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.1.
+2025.09.30 10:42:08 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\test\scala\sutd\compiler\Test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 10:42:10 INFO  Shutting down server
+2025.09.30 10:42:10 INFO  shutting down Metals
+2025.09.30 10:42:10 INFO  Exiting server
+2025.09.30 10:45:40 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.1.
+2025.09.30 10:45:41 INFO  Attempting to connect to the build server...
+2025.09.30 10:45:41 INFO  Found a Bloop server running
+2025.09.30 10:45:42 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.30 10:45:42 INFO  Attempting to connect to the build server...
+2025.09.30 10:45:42 INFO  Found a Bloop server running
+2025.09.30 10:45:42 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.30 10:45:42 INFO  time: Connected to build server in 0.45s
+2025.09.30 10:45:42 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.30 10:45:46 INFO  time: indexed workspace in 3.83s
+2025.09.30 10:45:46 INFO  compiling fp_intro-test (1 scala source)
+2025.09.30 10:45:46 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.30 10:45:46 INFO  time: compiled fp_intro-test in 0.68s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Sept 30, 2025 10:46:49 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 67
+Sept 30, 2025 10:47:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 140
+Exception in thread "pool-6-thread-1" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:208)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025.09.30 10:47:07 INFO  compiling fp_intro (1 scala source)
+2025.09.30 10:47:07 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.30 10:47:07 INFO  time: compiled fp_intro in 0.65s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.30 10:47:07 INFO  time: compiled fp_intro-test in 6ms
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.30 11:04:06 INFO  Shutting down server
+2025.09.30 11:04:06 INFO  shutting down Metals
+2025.09.30 11:04:07 INFO  Shut down connection with build server.
+2025.09.30 11:04:07 INFO  Shut down connection with build server.
+2025.09.30 11:04:06 INFO  Exiting server
+2025.09.30 12:48:00 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro' for client Visual Studio Code 1.104.2.
+2025.09.30 12:48:00 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 12:48:01 INFO  Attempting to connect to the build server...
+2025.09.30 12:48:01 INFO  No running Bloop server found, starting one.
+Sept 30, 2025 12:48:02 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+2025.09.30 12:48:02 INFO  Starting compilation server
+2025.09.30 12:48:02 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 12:48:02 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Sept 30, 2025 12:48:03 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2025.09.30 12:48:02 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Sept 30, 2025 12:48:03 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+2025.09.30 12:48:02 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 12:48:03 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 12:48:02 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 12:48:02 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 12:48:04 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 12:48:04 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 12:48:04 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.30 12:48:04 INFO  no build target found for C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\src\main\scala\sutd\compiler\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.09.30 12:48:05 INFO  Attempting to connect to the build server...
+2025.09.30 12:48:05 INFO  Found a Bloop server running
+2025.09.30 12:48:05 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_intro\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.30 12:48:04 INFO  time: Connected to build server in 3.49s
+2025.09.30 12:48:05 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.30 12:48:05 INFO  time: Imported build in 0.11s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.30 12:48:08 INFO  time: indexed workspace in 3.19s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Sept 30, 2025 12:48:09 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Sept 30, 2025 12:48:09 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Sept 30, 2025 12:48:09 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Sept 30, 2025 12:48:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 56
+Sept 30, 2025 12:48:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 57
+Sept 30, 2025 12:48:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 114
+Sept 30, 2025 12:50:08 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 208

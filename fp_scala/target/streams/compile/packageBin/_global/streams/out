@@ -1,0 +1,37 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\regex-match_3-0.0.1.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$Choice$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$Choice$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$Choice.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$Choice.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$Letter$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$Letter$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$Letter.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$Letter.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$Seq$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$Seq$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$Seq.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$Seq.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$Star$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$Star$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE$Star.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE$Star.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp$RE.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp$RE.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	sutd\compiler\regexmatch\RegExp.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\target\scala-3.7.2\classes\sutd\compiler\regexmatch\RegExp.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m

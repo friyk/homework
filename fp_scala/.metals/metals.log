@@ -17,3 +17,59 @@ INFO: Unsupported notification method: $/setTrace
 2024.09.05 13:25:36 INFO  Shutting down server
 2024.09.05 13:25:36 INFO  shutting down Metals
 2024.09.05 13:25:36 INFO  Exiting server
+2025.09.30 10:42:24 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala' for client Visual Studio Code 1.104.1.
+2025.09.30 10:42:29 INFO  Shutting down server
+2025.09.30 10:42:29 INFO  shutting down Metals
+2025.09.30 10:42:29 INFO  Exiting server
+2025.09.30 10:42:36 INFO  Started: Metals version 1.6.2 in folders 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala' for client Visual Studio Code 1.104.1.
+2025.09.30 10:42:39 INFO  running 'C:\Program Files\Java\jdk-25\bin\java.exe -Djline.terminal=jline.UnsupportedTerminal -Dsbt.log.noformat=true -Dfile.encoding=UTF-8 -jar C:\Users\wesle\AppData\Local\Temp\metals5200767244951586732\sbt-launch.jar -Dbloop.export-jar-classifiers=sources bloopInstall'
+2025.09.30 10:42:39 ERROR WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+2025.09.30 10:42:39 ERROR WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by net.openhft.hashing.UnsafeAccess (file:/C:/Users/wesle/.sbt/boot/scala-2.12.20/org.scala-sbt/sbt/1.11.6/zero-allocation-hashing-0.16.jar)
+2025.09.30 10:42:39 ERROR WARNING: Please consider reporting this to the maintainers of class net.openhft.hashing.UnsafeAccess
+2025.09.30 10:42:39 ERROR WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
+2025.09.30 10:42:39 ERROR WARNING: A restricted method in java.lang.System has been called
+2025.09.30 10:42:39 ERROR WARNING: java.lang.System::load has been called by com.sun.jna.Native in an unnamed module (file:/C:/Users/wesle/.sbt/boot/scala-2.12.20/org.scala-sbt/sbt/1.11.6/jna-5.12.0.jar)
+2025.09.30 10:42:39 ERROR WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+2025.09.30 10:42:39 ERROR WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+2025.09.30 10:42:39 ERROR 
+2025.09.30 10:42:40 INFO  [info] welcome to sbt 1.11.6 (Oracle Corporation Java 25)
+2025.09.30 10:42:42 INFO  [info] loading settings for project fp_scala-build-build from metals.sbt...
+2025.09.30 10:42:42 INFO  [info] loading project definition from C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\project\project
+2025.09.30 10:42:44 INFO  [info] loading settings for project fp_scala-build from metals.sbt...
+2025.09.30 10:42:44 INFO  [info] loading project definition from C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\project
+2025.09.30 10:42:46 INFO  [success] Generated .bloop\fp_scala-build.json
+2025.09.30 10:42:46 INFO  [success] Total time: 2 s, completed 30 Sept 2025, 10:42:46 am
+2025.09.30 10:42:48 INFO  [info] loading settings for project fp_scala from build.sbt...
+2025.09.30 10:42:48 INFO  [info] set current project to regex-match (in build file:/C:/Users/wesle/Desktop/School/Compiler/homework/fp_scala/)
+2025.09.30 10:42:48 INFO  [success] Generated .bloop\fp_scala.json
+2025.09.30 10:42:48 INFO  [success] Generated .bloop\fp_scala-test.json
+2025.09.30 10:42:48 INFO  [success] Total time: 1 s, completed 30 Sept 2025, 10:42:49 am
+2025.09.30 10:42:49 INFO  time: ran 'sbt bloopInstall' in 9.97s
+2025.09.30 10:42:49 INFO  Attempting to connect to the build server...
+2025.09.30 10:42:49 INFO  No running Bloop server found, starting one.
+2025.09.30 10:42:50 INFO  Starting compilation server
+2025.09.30 10:42:51 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.30 10:42:52 INFO  Attempting to connect to the build server...
+2025.09.30 10:42:52 INFO  Found a Bloop server running
+2025.09.30 10:42:52 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\project\.metals\bsp.trace.json or C:\Users\wesle\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.09.30 10:42:51 INFO  time: Connected to build server in 3.05s
+2025.09.30 10:42:52 INFO  Connected to Build server: Bloop v2.0.13
+2025.09.30 10:42:52 INFO  time: Imported build in 0.16s
+2025.09.30 10:42:59 INFO  time: indexed workspace in 7.31s
+2025.09.30 10:43:44 INFO  compiling fp_scala (1 scala source)
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.30 10:43:44 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.30 10:43:48 INFO  time: compiled fp_scala in 3.62s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.30 10:43:57 INFO  compiling fp_scala-test (1 scala source)
+2025.09.30 10:43:57 WARN  Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+2025.09.30 10:43:59 INFO  time: compiled fp_scala-test in 1.71s
+Option -Yresolve-term-conflict is deprecated: Use -Xresolve-term-conflict instead.
+Sept 30, 2025 10:44:09 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2025.09.30 11:04:03 INFO  Shutting down server
+2025.09.30 11:04:03 INFO  shutting down Metals
+2025.09.30 11:04:03 INFO  Shut down connection with build server.
+2025.09.30 11:04:03 INFO  Shut down connection with build server.
+2025.09.30 11:04:03 INFO  Exiting server

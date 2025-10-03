@@ -1,0 +1,4 @@
+[debug] [fp_scala-test] Classpath dependencies List()
+[debug] [fp_scala-test] Dependencies from configurations List(fp_scala)
+[debug] Bloop wrote the configuration of project 'fp_scala-test' to 'C:\Users\wesle\Desktop\School\Compiler\homework\fp_scala\.bloop\fp_scala-test.json'
+[success] Generated .bloop\fp_scala-test.json
